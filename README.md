@@ -17,4 +17,4 @@ Here are some ideas to get you started:
 
 - 🔭 I’m currently working on  front-end engineer
 - 🌱 I’m currently learning Javascript
-- 📫 How to reach me: 2770723534@qq.com
+- 📫 How to reach me: zhaoguiyang18@outlook.com
